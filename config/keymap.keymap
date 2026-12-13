@@ -19,11 +19,11 @@
 
         windows {
             bindings = <
-&trans  &trans      &trans    &trans    &trans                     &trans                                                                   &trans       &trans    &trans     &trans    &trans       &trans
-&trans  &kp Q       &kp W     &kp E     &kp R                      &kp T                                                                    &kp Y        &kp U     &kp I      &kp O     &kp P        &trans
-&trans  &kp A       &kp S     &kp D     &kp F                      &kp G                      &trans                 &trans                 &kp H        &kp J     &kp K      &kp L     &lt 1 ENTER  &trans
-&trans  &kp Z       &kp X     &kp C     &kp V                      &kp B                      &mt LEFT_GUI UP_ARROW  &mt RET TAB            &kp N        &kp M     &kp COMMA  &kp DOT   &lt 5 MINUS  &trans
-&trans  &kp ESCAPE  &kp LGUI  &kp LALT  &mt LANGUAGE_1 LANGUAGE_2  &mt LCTRL SPACE            &mt LEFT_SHIFT DOWN    &mt RSHIFT LANGUAGE_2  &lt 0 ENTER  &kp BSPC  &kp RALT   &kp RGUI  &kp ESCAPE   &trans
+&trans  &trans      &trans    &trans    &trans                     &trans                                                        &trans       &trans  &trans     &trans           &trans       &trans
+&trans  &kp Q       &kp W     &kp E     &kp R                      &kp T                                                         &kp Y        &kp U   &kp I      &kp O            &kp P        &trans
+&trans  &kp A       &kp S     &kp D     &kp F                      &kp G                      &trans                 &trans      &kp H        &kp J   &kp K      &kp L            &lt 1 ENTER  &trans
+&trans  &kp Z       &kp X     &kp C     &kp V                      &kp B                      &mt LEFT_GUI UP_ARROW  &lt 5 TAB   &kp N        &kp M   &kp COMMA  &kp DOT          &lt 4 MINUS  &trans
+&trans  &kp ESCAPE  &kp LGUI  &kp LALT  &mt LANGUAGE_1 LANGUAGE_2  &mt LCTRL SPACE            &mt LEFT_SHIFT DOWN    &lt 3 LEFT  &lt 2 RIGHT  &trans  &trans     &kp PRINTSCREEN  &kp ESCAPE   &trans
                                                                    &mt LANGUAGE_1 LANGUAGE_2
             >;
 
@@ -37,17 +37,6 @@
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans     &mt (RS(RC(Z))) RC(Z)     &mkp LCLK        &mkp MCLK       &mkp RCLK        &trans                    &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LC(T)  &kp LC(W)                 &msc SCRL_LEFT   &msc SCRL_DOWN  &msc SCRL_RIGHT  &trans                    &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp RC(C)  &mt (RG(V)) RC(V)         &trans           &trans          &kp LC(R)        &trans                    &trans
-                                        &trans
-            >;
-        };
-
-        layer_2 {
-            bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans                     &trans     &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                     &trans     &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans     &trans     &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp RG(T)  &kp RG(W)  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp RG(C)  &kp RG(V)  &trans  &trans  &trans  &trans  &trans
                                         &trans
             >;
         };
