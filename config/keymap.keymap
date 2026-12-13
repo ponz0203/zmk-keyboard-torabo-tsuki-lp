@@ -62,5 +62,16 @@
                                         &trans
             >;
         };
+
+        SYMBOL {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans                  &trans   &trans                             &trans                               &trans                    &trans         &trans
+&trans  &trans  &trans  &trans  &trans  &trans                  &trans   &trans                             &trans                               &kp AT_SIGN               &kp DEL        &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans   &mt LEFT_BRACKET LEFT_PARENTHESIS  &mt RIGHT_BRACKET RIGHT_PARENTHESIS  &mt SEMICOLON COLON       &kp BACKSPACE  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp SQT  &kp DOUBLE_QUOTES                  &kp UNDER                            &mt EXCLAMATION QUESTION  &kp SLASH      &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans   &trans                             &trans                               &trans                    &trans         &trans
+                                        &trans
+            >;
+        };
     };
 };
