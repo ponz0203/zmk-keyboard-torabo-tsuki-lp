@@ -32,11 +32,11 @@
 
         WINMOUSE {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans                     &trans                    &trans           &trans          &trans           &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                     &mt (LA(RIGHT)) RA(LEFT)  &kp RC(RS(TAB))  &msc SCRL_UP    &kp LC(TAB)      &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans     &trans                    &mkp LCLK        &mkp MCLK       &mkp RCLK        &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LC(T)  &kp LC(W)                 &msc SCRL_LEFT   &msc SCRL_DOWN  &msc SCRL_RIGHT  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp RC(C)  &mt (RG(V)) RC(V)         &trans           &trans          &kp LC(R)        &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans                     &trans                    &trans           &trans          &trans           &trans                    &trans
+&trans  &trans  &trans  &trans  &trans  &trans                     &mt (LA(RIGHT)) RA(LEFT)  &kp RC(RS(TAB))  &msc SCRL_UP    &kp LC(TAB)      &mt (RC(PLUS)) RC(MINUS)  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans     &mt (RS(RC(Z))) RC(Z)     &mkp LCLK        &mkp MCLK       &mkp RCLK        &trans                    &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LC(T)  &kp LC(W)                 &msc SCRL_LEFT   &msc SCRL_DOWN  &msc SCRL_RIGHT  &trans                    &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp RC(C)  &mt (RG(V)) RC(V)         &trans           &trans          &kp LC(R)        &trans                    &trans
                                         &trans
             >;
         };
