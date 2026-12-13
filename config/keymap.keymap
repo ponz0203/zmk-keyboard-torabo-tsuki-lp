@@ -76,11 +76,11 @@
 
         SHORTCUT {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans                  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans                            &trans             &trans        &trans            &trans         &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans                            &trans             &trans        &kp RG(UP_ARROW)  &trans         &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans            &trans             &kp RG(LEFT)  &kp RG(TAB)       &kp RG(RIGHT)  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans            &trans             &trans        &kp RG(DOWN)      &trans         &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp RC(RG(LEFT))  &kp RC(RG(RIGHT))  &trans        &trans            &trans         &trans  &trans
                                         &trans
             >;
         };
